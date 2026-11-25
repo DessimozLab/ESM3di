@@ -15,6 +15,10 @@ saved notebook figures or attempting a rerun.
 | Ebola protein analyses | [ebola_data](ebola_data/README.md) |
 | Flavivirus analyses | [flavi_redo](flavi_redo/README.md) |
 | Polyprotein cleavage prediction | [polyprotein_cut](polyprotein_cut/README.md) |
+| Distant-homologue benchmarks on Viro3D models (Rhabdoviridae, Picornaviridae; Paramyxoviridae and Phenuiviridae screened out) | [phylogeny/viro3d](phylogeny/viro3d/README.md) |
+| Prior-corrected decoding of 3Di states (tau sweep) | [state_prior_decoding](state_prior_decoding/README.md) |
+| Training-label quality for the Flaviviridae glycoproteins | [training_label_quality](training_label_quality/README.md) |
+| Iterative profile search with predicted 3Di; sequence profile baselines (MMseqs2, jackhmmer) for the distant-homologue benchmarks | [profile_search](profile_search/README.md) |
 | Metagenomic structural trees: fast structure-aware alignment, tree construction and drawing | [phylogeny/metagenomic_trees](phylogeny/metagenomic_trees/README.md) |
 | PDN data archive | [PDN_Data](PDN_Data/README.md) |
 | Historical training configurations | [legacy_configs](legacy_configs/README.md) |

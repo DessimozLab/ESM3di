@@ -1,0 +1,3 @@
+family,proteins,distant pairs,median identity (%),below 20% (%),ColabFold sensitivity to 1st FP,ColabFold detected at E<1e-3 (%)
+Paramyxoviridae,269,8149,24.9,26.8622,0.9905,94.8215
+Rhabdoviridae,578,40358,17.2,68.3805,0.947,85.5828

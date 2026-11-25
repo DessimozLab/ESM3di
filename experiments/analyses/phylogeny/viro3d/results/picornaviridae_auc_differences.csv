@@ -1,0 +1,4 @@
+comparison,difference,CI low,CI high
+ESM3Di - ColabFold,-0.0099,-0.0189,-0.0013
+ESM3Di - ProstT5,-0.0008,-0.0111,0.0102
+ESM3Di - MMseqs2,0.0667,0.048,0.089

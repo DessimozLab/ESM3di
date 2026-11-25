@@ -1,0 +1,8 @@
+== Picornaviridae: 353 proteins; distant pairs 9679; identity of distant pairs (Foldseek fident, aligned): median 20.5%, <20% 47%, <25% 70%, unaligned 0%
+   sensitivity to 1st FP 0.769; distant detected at E<1e-3 71.0%; other-protein pairs E<1e-3: 0
+   2B: distant detected 3%, median id 17%
+   2C: distant detected 100%, median id 25%
+   3A: distant detected 3%, median id 17%
+   3C: distant detected 100%, median id 19%
+   3D: distant detected 100%, median id 31%
+   VP1: distant detected 100%, median id 16%

@@ -1,0 +1,50 @@
+benchmark,protein,method,sensitivity to 1st FP,median identity of distant pairs (%)
+Flaviviridae,E0,structure 3Di (AlphaFold2),0.949,14.78
+Flaviviridae,E0,ESM3Di,0.7592,14.78
+Flaviviridae,E0,ProstT5,0.5453,14.78
+Flaviviridae,E0,MMseqs2,0.326,14.78
+Flaviviridae,E0,MMseqs2 profile,0.332,14.78
+Flaviviridae,E0,jackhmmer,0.484,14.78
+Flaviviridae,E0,ESM3Di or jackhmmer,0.785,14.78
+Flaviviridae,E1,structure 3Di (AlphaFold2),0.7609,16.97
+Flaviviridae,E1,ESM3Di,0.4545,16.97
+Flaviviridae,E1,ProstT5,0.3704,16.97
+Flaviviridae,E1,MMseqs2,0.5224,16.97
+Flaviviridae,E1,MMseqs2 profile,0.4544,16.97
+Flaviviridae,E1,jackhmmer,0.8973,16.97
+Flaviviridae,E1,ESM3Di or jackhmmer,0.8662,16.97
+Flaviviridae,E2,structure 3Di (AlphaFold2),0.8084,17.09
+Flaviviridae,E2,ESM3Di,0.094,17.09
+Flaviviridae,E2,ProstT5,0.0577,17.09
+Flaviviridae,E2,MMseqs2,0.1904,17.09
+Flaviviridae,E2,MMseqs2 profile,0.5572,17.09
+Flaviviridae,E2,jackhmmer,0.8236,17.09
+Flaviviridae,E2,ESM3Di or jackhmmer,0.7318,17.09
+Rhabdoviridae,G,structure 3Di (ColabFold),0.9874,17.7
+Rhabdoviridae,G,ESM3Di,0.9839,17.7
+Rhabdoviridae,G,ProstT5,0.9517,17.7
+Rhabdoviridae,G,MMseqs2,0.854,17.7
+Rhabdoviridae,G,MMseqs2 profile,0.9032,17.7
+Rhabdoviridae,G,jackhmmer,0.9655,17.7
+Rhabdoviridae,G,ESM3Di or jackhmmer,0.9866,17.7
+Rhabdoviridae,M,structure 3Di (ColabFold),0.9852,13.9
+Rhabdoviridae,M,ESM3Di,0.5634,13.9
+Rhabdoviridae,M,ProstT5,0.1755,13.9
+Rhabdoviridae,M,MMseqs2,0.2467,13.9
+Rhabdoviridae,M,MMseqs2 profile,0.6239,13.9
+Rhabdoviridae,M,jackhmmer,0.7901,13.9
+Rhabdoviridae,M,ESM3Di or jackhmmer,0.8208,13.9
+Rhabdoviridae,N,structure 3Di (ColabFold),0.9972,22.5
+Rhabdoviridae,N,ESM3Di,0.995,22.5
+Rhabdoviridae,N,ProstT5,0.922,22.5
+Rhabdoviridae,N,MMseqs2,0.8404,22.5
+Rhabdoviridae,N,MMseqs2 profile,0.8396,22.5
+Rhabdoviridae,N,jackhmmer,0.8447,22.5
+Rhabdoviridae,N,ESM3Di or jackhmmer,0.9935,22.5
+Rhabdoviridae,P,structure 3Di (ColabFold),0.6978,12.6
+Rhabdoviridae,P,ESM3Di,0.1011,12.6
+Rhabdoviridae,P,ProstT5,0.1003,12.6
+Rhabdoviridae,P,MMseqs2,0.0301,12.6
+Rhabdoviridae,P,MMseqs2 profile,0.0803,12.6
+Rhabdoviridae,P,jackhmmer,0.1362,12.6
+Rhabdoviridae,P,ESM3Di or jackhmmer,0.16,12.6

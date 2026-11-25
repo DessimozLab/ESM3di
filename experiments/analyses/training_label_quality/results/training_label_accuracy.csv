@@ -1,0 +1,7 @@
+,mean,mean,size,size
+set,glycoprotein-matched,random BFVD,glycoprotein-matched,random BFVD
+bin,,,,
+<50,0.463,0.469,75249,59723
+50-70,0.459,0.522,34487,36241
+70-90,0.418,0.561,59851,55129
+>=90,0.391,0.608,14435,47398

@@ -1,0 +1,5 @@
+protein,ESM3Di = ColabFold,ProstT5 = ColabFold,ESM3Di = ProstT5,ColabFold pLDDT,ColabFold MSA depth,ESM3Di sensitivity,ColabFold sensitivity
+N,0.3533,0.3384,0.6944,89.9,207.5,0.995,0.9972
+P,0.525,0.4939,0.7204,65.9,21.0,0.1011,0.6978
+M,0.4025,0.3318,0.6238,77.2,58.0,0.5634,0.9852
+G,0.4023,0.3794,0.6358,69.2,46.0,0.9839,0.9874

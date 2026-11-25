@@ -1,0 +1,7 @@
+== Phenuiviridae: 520 proteins; distant pairs 17079; identity of distant pairs (Foldseek fident, aligned): median 30.7%, <20% 14%, <25% 36%, unaligned 0%
+   sensitivity to 1st FP 0.992; distant detected at E<1e-3 96.9%; other-protein pairs E<1e-3: 0
+   GPC: distant detected 100%, median id 20%
+   L-DUF3770: distant detected 95%, median id 22%
+   L-RdRp: distant detected 100%, median id 35%
+   L-endo: distant detected 93%, median id 36%
+   N: distant detected 96%, median id 25%

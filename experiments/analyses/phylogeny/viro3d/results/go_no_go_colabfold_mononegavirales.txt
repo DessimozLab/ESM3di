@@ -1,0 +1,12 @@
+== Paramyxoviridae: 269 proteins; distant pairs 8149; identity of distant pairs (Foldseek fident, aligned): median 24.9%, <20% 27%, <25% 50%, unaligned 0%
+   sensitivity to 1st FP 0.990; distant detected at E<1e-3 94.8%; other-protein pairs E<1e-3: 0
+   F: distant detected 97%, median id 27%
+   M: distant detected 100%, median id 22%
+   N: distant detected 100%, median id 26%
+   P: distant detected 71%, median id 15%
+== Rhabdoviridae: 578 proteins; distant pairs 40358; identity of distant pairs (Foldseek fident, aligned): median 17.2%, <20% 68%, <25% 87%, unaligned 0%
+   sensitivity to 1st FP 0.947; distant detected at E<1e-3 85.6%; other-protein pairs E<1e-3: 0
+   G: distant detected 99%, median id 18%
+   M: distant detected 93%, median id 14%
+   N: distant detected 86%, median id 22%
+   P: distant detected 22%, median id 13%

@@ -1,0 +1,3 @@
+benchmark,method,SCOPe fold sensitivity,SCOPe superfamily sensitivity,SCOPe family sensitivity
+SCOPe viral subset,Foldseek (structures),0.013529170566925946,0.3981621753910664,0.9258774911078071
+SCOPe viral subset,ProstT5,0.009809388037398788,0.3647409803302023,0.8958706842965118

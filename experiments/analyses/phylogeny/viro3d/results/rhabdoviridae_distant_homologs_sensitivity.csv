@@ -1,0 +1,5 @@
+method,mean sensitivity,CI low,CI high,distant detected at E<1e-3 (%),other-protein pairs at E<1e-3
+ColabFold,0.9426,0.9314,0.9525,85.8764,0
+ESM3Di,0.7352,0.7083,0.7614,72.2409,135
+ProstT5,0.6043,0.5755,0.637,51.7221,4
+MMseqs2,0.5594,0.5323,0.5907,56.9924,0

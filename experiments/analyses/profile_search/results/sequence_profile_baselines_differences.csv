@@ -1,0 +1,13 @@
+benchmark,comparison,difference,CI low,CI high
+Flaviviridae,ESM3Di - structure 3Di (AlphaFold2),-0.1013,-0.1191,-0.0845
+Flaviviridae,ESM3Di - ProstT5,0.0289,0.0137,0.0446
+Flaviviridae,ESM3Di - MMseqs2,0.1003,0.0773,0.1201
+Flaviviridae,ESM3Di - MMseqs2 profile,0.0933,0.0606,0.1225
+Flaviviridae,ESM3Di - jackhmmer,-0.048,-0.0713,-0.0241
+Flaviviridae,ESM3Di - ESM3Di or jackhmmer,-0.0847,-0.1014,-0.0692
+Rhabdoviridae,ESM3Di - structure 3Di (ColabFold),-0.0347,-0.0445,-0.0241
+Rhabdoviridae,ESM3Di - ProstT5,0.0355,0.0241,0.0504
+Rhabdoviridae,ESM3Di - MMseqs2,0.1059,0.0826,0.1276
+Rhabdoviridae,ESM3Di - MMseqs2 profile,0.0451,0.0266,0.0621
+Rhabdoviridae,ESM3Di - jackhmmer,0.022,0.0058,0.0377
+Rhabdoviridae,ESM3Di - ESM3Di or jackhmmer,-0.0133,-0.0181,-0.0093
