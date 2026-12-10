@@ -1,0 +1,10 @@
+== Orthoherpesviridae: 385 proteins; distant pairs 7740; identity of distant pairs (Foldseek fident, aligned): median 26.6%, <20% 20%, <25% 43%, unaligned 0%
+   sensitivity to 1st FP 0.922; distant detected at E<1e-3 91.3%; other-protein pairs E<1e-3: 0
+   DUT: distant detected 100%, median id 17%
+   MCP: distant detected 100%, median id 26%
+   POL: distant detected 100%, median id 33%
+   PORTAL: distant detected 100%, median id 22%
+   PROTEASE: distant detected 98%, median id 22%
+   SCP: distant detected 20%, median id 18%
+   UNG: distant detected 100%, median id 41%
+   gB: distant detected 100%, median id 26%

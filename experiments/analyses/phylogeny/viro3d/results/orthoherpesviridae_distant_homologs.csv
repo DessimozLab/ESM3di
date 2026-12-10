@@ -1,0 +1,5 @@
+method,distant AUC (E-value),CI low,CI high,distant detected at E<1e-3 (%),other-protein pairs E<1e-3,"close AUC (fident, same vs other genus)",sensitivity to 1st FP,sens CI low,sens CI high
+ColabFold,0.9667,0.9402,0.984,91.2661,0,0.9227,0.9222,0.9013,0.9445
+ESM3Di,0.9557,0.9253,0.977,89.8062,67,0.9236,0.914,0.8912,0.9392
+ProstT5,0.9632,0.94,0.9814,87.9587,7,0.9194,0.9089,0.8873,0.9344
+MMseqs2,0.9385,0.8991,0.9689,87.9845,0,0.9063,0.8966,0.8729,0.9196

@@ -1,0 +1,13 @@
+identity,method,pairs,AUC,detected (%)
+below 20%,ColabFold,1578,0.8716,69.455
+below 20%,ESM3Di,1578,0.8309,69.2015
+below 20%,ProstT5,1578,0.8587,64.6388
+below 20%,MMseqs2,1578,0.7511,49.9366
+20-35%,ColabFold,3691,0.9866,95.0691
+20-35%,ESM3Di,3691,0.9806,92.2514
+20-35%,ProstT5,3691,0.9842,90.4362
+20-35%,MMseqs2,3691,0.979,96.4237
+35% or more,ColabFold,2471,0.9976,99.5144
+35% or more,ESM3Di,2471,0.9981,99.312
+35% or more,ProstT5,2471,0.9984,99.1501
+35% or more,MMseqs2,2471,0.9977,99.6762

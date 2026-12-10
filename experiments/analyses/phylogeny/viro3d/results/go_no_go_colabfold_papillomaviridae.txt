@@ -1,0 +1,8 @@
+== Papillomaviridae: 338 proteins; distant pairs 8943; identity of distant pairs (Foldseek fident, aligned): median 32.3%, <20% 3%, <25% 12%, unaligned 0%
+   sensitivity to 1st FP 0.988; distant detected at E<1e-3 98.0%; other-protein pairs E<1e-3: 0
+   E1: distant detected 100%, median id 40%
+   E2: distant detected 100%, median id 29%
+   E6: distant detected 96%, median id 28%
+   E7: distant detected 90%, median id 31%
+   L1: distant detected 100%, median id 48%
+   L2: distant detected 100%, median id 29%

@@ -4,14 +4,15 @@
 recognises distant homologues better than ProstT5 and MMseqs2 but clearly less well than 3Di from AlphaFold2
 structures. Is that specific to those glycoproteins, or general for fast-evolving viral proteins below the
 twilight zone? This folder runs the same benchmark on independent data from one source, Viro3D: other proteins,
-other families, another structure source. Four families were screened; the *Rhabdoviridae* and the
-*Picornaviridae* passed the go/no-go check and were evaluated.
+other families, another structure source. Six families from four ICTV realms were screened; the
+*Rhabdoviridae*, *Picornaviridae* and *Orthoherpesviridae* passed the go/no-go check and were evaluated.
 
 **Notebooks** (go/no-go, twilight zone, distant-homologue AUC and sensitivity, by protein and identity, false
 positives, 3Di agreement; figures in `figures/`):
 - [rhabdoviridae_distant_homologs.ipynb](rhabdoviridae_distant_homologs.ipynb) (script version of the same
   numbers: [evaluate_rhabdoviridae.py](evaluate_rhabdoviridae.py))
 - [picornaviridae_distant_homologs.ipynb](picornaviridae_distant_homologs.ipynb)
+- *Orthoherpesviridae*: script only, [evaluate_orthoherpesviridae.py](evaluate_orthoherpesviridae.py)
 
 **Data.** Viro3D (Litvin et al. 2025, *Mol Syst Biol*, doi:10.1038/s44320-025-00147-9; Zenodo
 10.5281/zenodo.15622906): ColabFold models (with MSAs, the analogue of the AlphaFold2 reference) of the proteins
@@ -29,6 +30,15 @@ checked by genome position, not by a sequence or structure search:
 - *Picornaviridae* (VP1, 2B, 2C, 3A, 3C, 3D): mature peptides of the polyprotein in polyprotein order, one genome
   record per species (63 species with annotated peptides). Excluded: VP2 and VP3 (same jelly-roll fold as VP1),
   VP4 and 3B/VPg (too short), 2A (unrelated proteins in different genera).
+- *Papillomaviridae* (E1, E2, E6, E7, L1, L2; Monodnaviria): the conserved genome order E6 < E7 < E1 < E2 <
+  L2 < L1 on one strand. Excluded: the ambiguous "early protein" / "late protein" / "transforming protein"
+  annotations, and E4/E5 (short and variable).
+- *Orthoherpesviridae* (Duplodnaviria: major capsid protein, DNA polymerase catalytic subunit, capsid portal
+  protein, capsid maturation protease, glycoprotein B, small capsid protein, uracil-DNA glycosylase, dUTPase):
+  **labels rest on functional annotation alone**, because herpesvirus gene order is rearranged between
+  subfamilies so no positional check is possible. Functional annotation is homology-derived, which is the
+  circularity objected to elsewhere in this folder; it is milder here because the eight classes are grossly
+  distinct, so the negatives are unambiguous. Treat this family as supporting, not primary.
 
 In every family: species with two proteins of one label dropped, models with ColabFold pLDDT < 50 dropped.
 
@@ -42,6 +52,8 @@ find nearly all of them.
 | *Phenuiviridae* N, GPC, L regions (520) | 31%; 14% | 0.992 | stop: above the twilight zone, saturated (GPC: 20%, 100% detected) |
 | *Rhabdoviridae* N, P, M, G (578) | 17%; 68% | 0.947 | go |
 | *Picornaviridae* VP1, 2B, 2C, 3A, 3C, 3D (353) | 20.5%; 47% | 0.769 | go |
+| *Papillomaviridae* E1, E2, E6, E7, L1, L2 (338) | 32%; 3% | 0.988 | stop: above the twilight zone, saturated |
+| *Orthoherpesviridae* 8 core proteins (385) | 27%; 20% | 0.922 | go, marginal |
 
 Within most families the genera are not divergent enough, or structure 3Di already finds everything; a
 family-level benchmark separates methods only in very old families. The check was applied per family; per
@@ -132,3 +144,46 @@ Two observations bear on training (*Rhabdoviridae*):
 Limitations: labels from annotation plus genome position (not expert-curated groups); ColabFold models of ICTV
 exemplars, most of which are probably in BFVD (overlap not measured); poorly folded members (pLDDT < 50) left
 out; *Picornaviridae* restricted to the 63 species with annotated peptides and dominated by *Enterovirus*.
+
+## Results: Orthoherpesviridae (2026-11-26)
+
+385 proteins, 62 species, 14 genera, 8 core proteins; 7,740 distant pairs, 64,800 pairs of different proteins.
+Run to test whether the deficit seen in the RNA virus families is realm-dependent, since every other benchmark
+here is *Riboviria*. [evaluate_orthoherpesviridae.py](evaluate_orthoherpesviridae.py),
+`results/orthoherpesviridae_*.csv`.
+
+| | distant AUC (E-value) | sensitivity to 1st FP | distant detected at E < 1e-3 | other-protein pairs at E < 1e-3 |
+|---|---|---|---|---|
+| ColabFold 3Di | 0.967 (0.940-0.984) | 0.922 | 91.3% | 0 |
+| ESM3Di | 0.956 (0.925-0.977) | 0.914 | 89.8% | 67 |
+| ProstT5 | 0.963 (0.940-0.981) | 0.909 | 88.0% | 7 |
+| MMseqs2 | 0.938 (0.899-0.969) | 0.897 | 88.0% | 0 |
+
+ESM3Di - ColabFold: -0.011 (-0.019 to -0.004); ESM3Di - ProstT5: -0.008 (-0.015 to -0.000); ESM3Di - MMseqs2:
++0.017 (0.008 to 0.029).
+
+Sensitivity to the first false positive by protein:
+
+| protein | median identity | ColabFold | ESM3Di | ProstT5 | MMseqs2 |
+|---|---|---|---|---|---|
+| dUTPase | 17.4% | 1.000 | 1.000 | 1.000 | 0.839 |
+| small capsid protein | 18.1% | **0.341** | **0.281** | 0.300 | 0.303 |
+| capsid maturation protease | 21.5% | 0.994 | 0.984 | 0.924 | 0.982 |
+| capsid portal protein | 21.7% | 1.000 | 1.000 | 1.000 | 1.000 |
+| glycoprotein B | 26.1% | 1.000 | 1.000 | 1.000 | 1.000 |
+| major capsid protein | 26.2% | 1.000 | 1.000 | 1.000 | 1.000 |
+| DNA polymerase | 32.9% | 1.000 | 1.000 | 1.000 | 1.000 |
+| uracil-DNA glycosylase | 40.6% | 1.000 | 1.000 | 1.000 | 1.000 |
+
+**No realm-specific deficit.** Seven of the eight proteins are recognised completely by every 3Di method,
+ESM3Di included, and the one that is not - the 114-residue small capsid protein - defeats structure-derived
+3Di as well (0.341). That is the same shape as the *Picornaviridae*: well-folded proteins with ancient folds at
+ceiling, one small protein hard for everyone. The aggregate gap to structures is 0.008 in sensitivity.
+
+**But this is weak evidence of absence.** The benchmark is near-saturated: structure 3Di reaches 0.922 and
+seven of eight proteins sit at exactly 1.000, so there is little room for a deficit to show. It rules out a
+large *Duplodnaviria*-specific deficit, not a modest one. ESM3Di's 67 spurious cross-protein hits against
+ColabFold's 0 and ProstT5's 7 is the one place it looks worse, matching the pattern in the *Rhabdoviridae*.
+
+Also note that *Papillomaviridae* - the better-labelled of the two new families, and the only *Monodnaviria*
+candidate with enough genera - failed the go/no-go, so that realm remains untested.

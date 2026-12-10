@@ -1,0 +1,14 @@
+family,protein,gap,alignment recovery,entropy deficit,coil excess,coil-run excess
+Flaviviridae,E0,0.19,0.282,1.2068,0.2876,0.222
+Flaviviridae,E1,0.306,0.352,1.1934,0.1561,0.1291
+Flaviviridae,E2,0.714,0.178,1.4771,0.3181,0.246
+Picornaviridae,2B,0.008,0.383,0.6167,-0.004,-0.0122
+Picornaviridae,2C,0.0,0.793,0.2123,0.0272,0.0043
+Picornaviridae,3A,0.048,0.469,0.2309,0.009,-0.0031
+Picornaviridae,3C,0.0,0.767,0.2225,0.0639,0.0127
+Picornaviridae,3D,0.0,0.893,0.1334,0.046,0.0373
+Picornaviridae,VP1,0.0,0.611,0.5754,0.1489,0.1268
+Rhabdoviridae,G,0.004,0.352,0.9107,0.1381,0.0713
+Rhabdoviridae,M,0.422,0.272,0.904,0.0652,0.0118
+Rhabdoviridae,N,0.002,0.534,0.8957,0.0747,0.049
+Rhabdoviridae,P,0.597,0.143,0.6028,-0.0087,-0.0533

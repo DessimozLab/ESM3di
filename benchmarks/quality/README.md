@@ -50,6 +50,29 @@ per query, level and method) and the figures in [figures/](figures).
 
 This notebook replaces the earlier `benchmarks/comparisons/scope_family.ipynb`.
 
+### Known defect in the class labels (found 2026-12-02)
+
+`scope_family.ipynb`, and the reimplementation in
+[state_prior_decoding/evaluate_searches.py](../../experiments/analyses/state_prior_decoding/evaluate_searches.py),
+split the SCOPe sccs string (`a.1.1.1`) and keep fields 1, 2 and 3 as fold / superfamily / family. **Those
+fields are indices relative to the parent, not global identifiers**, so `a.1.1.1` and `b.1.1.1` compare as the
+same fold, superfamily and family. Across SCOPe there are 403 distinct fold indices against 1,485 real folds,
+64 superfamily indices against 2,368 real superfamilies, and 88 family indices against 5,431 real families.
+In the viral subset this shows up as only 18 distinct "superfamilies" spanning 1 to 12,447 domains.
+
+Re-scoring the same ESM3Di all-vs-all alignments with cumulative, globally unique labels
+(`class.fold`, `class.fold.sf`, full sccs):
+
+| labels | family | superfamily | fold |
+|---|---|---|---|
+| as published (parent-relative) | 0.9093 | 0.3923 | 0.0039 |
+| **corrected (global)** | **0.9201** | **0.4801** | 0.0043 |
+
+Family moves by +0.011 and **superfamily by +0.088**, so the published superfamily figure substantially
+*understates* performance. The defect affects every method scored this way, so the ProstT5 and
+experimental-structure reference lines need recomputing before any comparison is restated — the ranking may
+well be unchanged. Script: [experiments/analyses/substitution_matrix/rescore_scope.py](../../experiments/analyses/substitution_matrix/rescore_scope.py).
+
 ## MLM versus 3Di-only fine-tuning — [3di_alignment_mlm_vs_3di_only.ipynb](3di_alignment_mlm_vs_3di_only.ipynb)
 
 The same MetaVR alignment benchmark, used to compare two ESM3Di checkpoints

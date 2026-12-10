@@ -1,0 +1,6 @@
+matrix,fitted on,Pearson vs Foldseek mat3di,mean |difference|,lambda,coil (D) self-score
+"estimator check: structure 3Di, all families",all,0.9611571312585363,2.447619047619048,0.35436471926463875,4.0
+ESM3Di refit (heldout_flavi),not Flaviviridae,0.7915179824035063,2.6285714285714286,0.3457618072381793,3.0
+ESM3Di refit (heldout_rhabdo),not Rhabdoviridae,0.8386351830444772,2.5714285714285716,0.32243147313789544,3.0
+ESM3Di refit (heldout_picorna),not Picornaviridae,0.7569253891611613,3.466666666666667,0.37963937614070564,1.0
+ESM3Di refit (pooled),all three,0.7999028089452201,2.5714285714285716,0.37230167185976426,2.0

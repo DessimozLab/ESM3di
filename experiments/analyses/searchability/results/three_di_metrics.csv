@@ -1,0 +1,14 @@
+protein,identity,substitution score,self score,substitution retained,alignment recovery,distant pairs,family
+E0,0.3862,1.2184,5.7169,0.2131,0.2817,21911,Flaviviridae
+E1,0.4768,1.281,4.5899,0.2791,0.3522,10724,Flaviviridae
+E2,0.3395,0.5851,5.2513,0.1114,0.1779,10569,Flaviviridae
+G,0.408,1.0018,5.1461,0.1947,0.3524,12389,Rhabdoviridae
+M,0.4011,1.2166,5.4022,0.2252,0.2724,10251,Rhabdoviridae
+N,0.3579,0.6963,4.9585,0.1404,0.5338,13858,Rhabdoviridae
+P,0.5355,1.6673,4.3002,0.3877,0.1431,3860,Rhabdoviridae
+2B,0.672,2.1964,3.8796,0.5661,0.3827,1177,Picornaviridae
+2C,0.698,3.2439,4.8611,0.6673,0.793,1846,Picornaviridae
+3A,0.7825,2.5739,3.5284,0.7295,0.4692,1724,Picornaviridae
+3C,0.6021,3.7593,5.8634,0.6411,0.7674,1574,Picornaviridae
+3D,0.6324,3.4431,5.3478,0.6438,0.8933,1574,Picornaviridae
+VP1,0.5207,2.9606,5.3904,0.5492,0.6111,1784,Picornaviridae

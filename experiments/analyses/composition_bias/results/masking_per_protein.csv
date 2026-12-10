@@ -1,0 +1,66 @@
+family,variant,protein,sensitivity to 1st FP
+Flaviviridae,baseline,E0,0.7589759629568136
+Flaviviridae,baseline,E1,0.4555304854886695
+Flaviviridae,baseline,E2,0.0942615278988109
+Flaviviridae,mask runs >=5,E0,0.7591227581605937
+Flaviviridae,mask runs >=5,E1,0.2694046196734368
+Flaviviridae,mask runs >=5,E2,0.0531755141646747
+Flaviviridae,mask runs >=8,E0,0.7570063299079958
+Flaviviridae,mask runs >=8,E1,0.2931280432475175
+Flaviviridae,mask runs >=8,E2,0.0501509563394067
+Flaviviridae,"mask low entropy (w=12, <1.2 bits)",E0,0.6895611638304316
+Flaviviridae,"mask low entropy (w=12, <1.2 bits)",E1,0.192993210824752
+Flaviviridae,"mask low entropy (w=12, <1.2 bits)",E2,0.0246994767247237
+Rhabdoviridae,baseline,G,0.9839310043100244
+Rhabdoviridae,baseline,M,0.5634263786920134
+Rhabdoviridae,baseline,N,0.9949778934011608
+Rhabdoviridae,baseline,P,0.1010768603812097
+Rhabdoviridae,mask runs >=5,G,0.9557271688615884
+Rhabdoviridae,mask runs >=5,M,0.3216456678831618
+Rhabdoviridae,mask runs >=5,N,0.9731193478510564
+Rhabdoviridae,mask runs >=5,P,0.0648650454217666
+Rhabdoviridae,mask runs >=8,G,0.9695895294651092
+Rhabdoviridae,mask runs >=8,M,0.3712315464848703
+Rhabdoviridae,mask runs >=8,N,0.9832070185855852
+Rhabdoviridae,mask runs >=8,P,0.0804338531563928
+Rhabdoviridae,"mask low entropy (w=12, <1.2 bits)",G,0.8528746044275333
+Rhabdoviridae,"mask low entropy (w=12, <1.2 bits)",M,0.1368339327810492
+Rhabdoviridae,"mask low entropy (w=12, <1.2 bits)",N,0.8705420046414872
+Rhabdoviridae,"mask low entropy (w=12, <1.2 bits)",P,0.0218122748839406
+Picornaviridae,baseline,2B,0.2813106522937655
+Picornaviridae,baseline,2C,1.0
+Picornaviridae,baseline,3A,0.2323744122476718
+Picornaviridae,baseline,3C,1.0
+Picornaviridae,baseline,3D,1.0
+Picornaviridae,baseline,VP1,1.0
+Picornaviridae,mask runs >=5,2B,0.1911612804883058
+Picornaviridae,mask runs >=5,2C,1.0
+Picornaviridae,mask runs >=5,3A,0.1097388331470041
+Picornaviridae,mask runs >=5,3C,1.0
+Picornaviridae,mask runs >=5,3D,1.0
+Picornaviridae,mask runs >=5,VP1,1.0
+Picornaviridae,mask runs >=8,2B,0.2019486906371358
+Picornaviridae,mask runs >=8,2C,1.0
+Picornaviridae,mask runs >=8,3A,0.1163952412001249
+Picornaviridae,mask runs >=8,3C,1.0
+Picornaviridae,mask runs >=8,3D,1.0
+Picornaviridae,mask runs >=8,VP1,1.0
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",2B,0.1798738483822046
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",2C,1.0
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",3A,0.1005743533484716
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",3C,1.0
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",3D,1.0
+Picornaviridae,"mask low entropy (w=12, <1.2 bits)",VP1,0.9946698222599334
+Flaviviridae,mask random blocks (matched sizes),E0,0.6258721157410673
+Flaviviridae,mask random blocks (matched sizes),E1,0.24777165177404123
+Flaviviridae,mask random blocks (matched sizes),E2,0.04043098650123816
+Rhabdoviridae,mask random blocks (matched sizes),G,0.8988590387040692
+Rhabdoviridae,mask random blocks (matched sizes),M,0.35223859129673035
+Rhabdoviridae,mask random blocks (matched sizes),N,0.9816587984624185
+Rhabdoviridae,mask random blocks (matched sizes),P,0.034089105231301924
+Picornaviridae,mask random blocks (matched sizes),2B,0.147321007910443
+Picornaviridae,mask random blocks (matched sizes),2C,1.0
+Picornaviridae,mask random blocks (matched sizes),3A,0.10163878325749894
+Picornaviridae,mask random blocks (matched sizes),3C,1.0
+Picornaviridae,mask random blocks (matched sizes),3D,1.0
+Picornaviridae,mask random blocks (matched sizes),VP1,0.9977932237168994

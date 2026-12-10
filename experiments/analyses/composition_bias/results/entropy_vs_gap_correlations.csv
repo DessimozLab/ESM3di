@@ -1,0 +1,11 @@
+predictor,scope,n,Spearman with gap
+entropy deficit,pooled (13 classes),13,0.722
+coil excess,pooled (13 classes),13,0.187
+coil-run excess,pooled (13 classes),13,0.092
+alignment recovery,pooled (13 classes),13,-0.943
+entropy deficit,Flaviviridae,3,0.5
+alignment recovery,Flaviviridae,3,-0.5
+entropy deficit,Picornaviridae,6,0.541
+alignment recovery,Picornaviridae,6,-0.778
+entropy deficit,Rhabdoviridae,4,-0.4
+alignment recovery,Rhabdoviridae,4,-1.0

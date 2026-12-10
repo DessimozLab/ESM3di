@@ -1,0 +1,65 @@
+distant AUC,sensitivity to 1st FP,distant detected (%),other-protein pairs E<1e-3,family,arm,bitscore threshold (99.9 pct bg),recovered at matched bg (%),protein
+0.8746840172665241,0.4615575142906085,39.01953522821961,39.0,Flaviviridae,default (no --sub-mat),181.0,40.686047588186284,
+,0.7589759629568136,,,Flaviviridae,default (no --sub-mat),,,E0
+,0.4555304854886695,,,Flaviviridae,default (no --sub-mat),,,E1
+,0.0942615278988109,,,Flaviviridae,default (no --sub-mat),,,E2
+0.8746840172665241,0.4615575142906085,39.01953522821961,39.0,Flaviviridae,stock mat3di via --sub-mat,181.0,40.686047588186284,
+,0.7589759629568136,,,Flaviviridae,stock mat3di via --sub-mat,,,E0
+,0.4555304854886695,,,Flaviviridae,stock mat3di via --sub-mat,,,E1
+,0.0942615278988109,,,Flaviviridae,stock mat3di via --sub-mat,,,E2
+0.864759982182023,0.43705507620819883,34.75835570780483,3.0,Flaviviridae,"ESM3Di refit, leave-one-family-out",152.0,41.54939357466901,
+,0.7619232023641811,,,Flaviviridae,"ESM3Di refit, leave-one-family-out",,,E0
+,0.3917055432288407,,,Flaviviridae,"ESM3Di refit, leave-one-family-out",,,E1
+,0.07483265046504396,,,Flaviviridae,"ESM3Di refit, leave-one-family-out",,,E2
+0.8665968545412063,0.4373048856223409,33.617257661327656,4.0,Flaviviridae,"ESM3Di refit, pooled (leaky)",146.0,41.68826960466623,
+,0.7593224290499124,,,Flaviviridae,"ESM3Di refit, pooled (leaky)",,,E0
+,0.39848637136570225,,,Flaviviridae,"ESM3Di refit, pooled (leaky)",,,E1
+,0.07209509277977613,,,Flaviviridae,"ESM3Di refit, pooled (leaky)",,,E2
+0.9511929538318746,0.7352399769350819,72.24094355518112,135.0,Rhabdoviridae,default (no --sub-mat),166.55400000001828,75.64795083998216,
+,0.9839310043100244,,,Rhabdoviridae,default (no --sub-mat),,,G
+,0.5634263786920134,,,Rhabdoviridae,default (no --sub-mat),,,M
+,0.9949778934011608,,,Rhabdoviridae,default (no --sub-mat),,,N
+,0.10107686038120972,,,Rhabdoviridae,default (no --sub-mat),,,P
+0.9511929538318746,0.7352399769350819,72.24094355518112,135.0,Rhabdoviridae,stock mat3di via --sub-mat,166.55400000001828,75.64795083998216,
+,0.9839310043100244,,,Rhabdoviridae,stock mat3di via --sub-mat,,,G
+,0.5634263786920134,,,Rhabdoviridae,stock mat3di via --sub-mat,,,M
+,0.9949778934011608,,,Rhabdoviridae,stock mat3di via --sub-mat,,,N
+,0.10107686038120972,,,Rhabdoviridae,stock mat3di via --sub-mat,,,P
+0.9438788472349366,0.722375646287003,68.34084939788889,24.0,Rhabdoviridae,"ESM3Di refit, leave-one-family-out",131.0,75.40264631547649,
+,0.956192248056265,,,Rhabdoviridae,"ESM3Di refit, leave-one-family-out",,,G
+,0.5521854844851471,,,Rhabdoviridae,"ESM3Di refit, leave-one-family-out",,,M
+,0.9995368196040606,,,Rhabdoviridae,"ESM3Di refit, leave-one-family-out",,,N
+,0.07955124426096961,,,Rhabdoviridae,"ESM3Di refit, leave-one-family-out",,,P
+0.953140841689292,0.7401596575193223,69.35923484810942,11.0,Rhabdoviridae,"ESM3Di refit, pooled (leaky)",126.0,77.6351652708261,
+,0.9764682025369502,,,Rhabdoviridae,"ESM3Di refit, pooled (leaky)",,,G
+,0.5823358090962104,,,Rhabdoviridae,"ESM3Di refit, pooled (leaky)",,,M
+,0.9988703959031922,,,Rhabdoviridae,"ESM3Di refit, pooled (leaky)",,,N
+,0.10717256789320175,,,Rhabdoviridae,"ESM3Di refit, pooled (leaky)",,,P
+0.9268109848190413,0.7635175139209349,70.80276888108276,0.0,Picornaviridae,default (no --sub-mat),70.0,73.66463477631987,
+,0.28131065229376556,,,Picornaviridae,default (no --sub-mat),,,2B
+,1.0,,,Picornaviridae,default (no --sub-mat),,,2C
+,0.2323744122476718,,,Picornaviridae,default (no --sub-mat),,,3A
+,1.0,,,Picornaviridae,default (no --sub-mat),,,3C
+,1.0,,,Picornaviridae,default (no --sub-mat),,,3D
+,1.0,,,Picornaviridae,default (no --sub-mat),,,VP1
+0.9268109848190413,0.7635175139209349,70.80276888108276,0.0,Picornaviridae,stock mat3di via --sub-mat,70.0,73.66463477631987,
+,0.28131065229376556,,,Picornaviridae,stock mat3di via --sub-mat,,,2B
+,1.0,,,Picornaviridae,stock mat3di via --sub-mat,,,2C
+,0.2323744122476718,,,Picornaviridae,stock mat3di via --sub-mat,,,3A
+,1.0,,,Picornaviridae,stock mat3di via --sub-mat,,,3C
+,1.0,,,Picornaviridae,stock mat3di via --sub-mat,,,3D
+,1.0,,,Picornaviridae,stock mat3di via --sub-mat,,,VP1
+0.8876511860140065,0.7461890622323147,69.73860936047113,0.0,Picornaviridae,"ESM3Di refit, leave-one-family-out",93.0,71.18503977683645,
+,0.28424721848425816,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,2B
+,1.0,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,2C
+,0.12991471298322263,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,3A
+,1.0,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,3C
+,1.0,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,3D
+,0.999731182795699,,,Picornaviridae,"ESM3Di refit, leave-one-family-out",,,VP1
+0.9273837584930175,0.7589539500845768,70.29651823535488,0.0,Picornaviridae,"ESM3Di refit, pooled (leaky)",75.0,73.56131831800806,
+,0.2839145508894114,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,2B
+,1.0,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,2C
+,0.2037885620409111,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,3A
+,1.0,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,3C
+,1.0,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,3D
+,1.0,,,Picornaviridae,"ESM3Di refit, pooled (leaky)",,,VP1

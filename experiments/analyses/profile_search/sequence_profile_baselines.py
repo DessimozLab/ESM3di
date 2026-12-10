@@ -152,6 +152,13 @@ def evaluate(bench):
     # complementarity: a pair counts as found if either search finds it (the better of the two E-values)
     pair_e["ESM3Di or jackhmmer"] = np.minimum(pair_e["ESM3Di"], pair_e["jackhmmer"])
     methods.append("ESM3Di or jackhmmer")
+    # the same union for ProstT5, to separate "predicted 3Di complements profiles" from
+    # "ESM3Di specifically complements profiles"
+    pair_e["ProstT5 or jackhmmer"] = np.minimum(pair_e["ProstT5"], pair_e["jackhmmer"])
+    methods.append("ProstT5 or jackhmmer")
+    struct = next(m for m in pair_e if m.startswith("structure 3Di"))
+    pair_e["structure 3Di or jackhmmer"] = np.minimum(pair_e[struct], pair_e["jackhmmer"])
+    methods.append("structure 3Di or jackhmmer")
     same_p = (protein[:, None] == protein[None, :])[iu]
     same_g = (group[:, None] == group[None, :])[iu]
     distant, other = same_p & ~same_g, ~same_p

@@ -20,8 +20,15 @@ ColabFold models of the proteins of one exemplar virus per ICTV species. All out
      tiny), 2A (not homologous across genera), 3B/VPg (about 22 residues), L (only in some genera).
    Species with two proteins of one label are dropped; ColabFold pLDDT >= 50.
 2. ColabFold models of the selected proteins, one file each from the Viro3D server.
-3. Go/no-go per family on ColabFold 3Di (go_no_go.py): Rhabdoviridae and Picornaviridae passed,
-   Paramyxoviridae and Phenuiviridae failed (see README), so only the ColabFold search is run for those.
+   - Papillomaviridae E1/E2/E6/E7/L1/L2 (Monodnaviria) in the conserved genome order E6 < E7 < E1 < E2 < L2 < L1
+     on one strand, and Orthoherpesviridae core genes (Duplodnaviria: major capsid protein, DNA polymerase
+     catalytic subunit, capsid portal protein, capsid maturation protease, glycoprotein B, small capsid
+     protein, uracil-DNA glycosylase, dUTPase). Herpesvirus gene order is rearranged between subfamilies, so
+     those labels rest on functional annotation alone, which is homology-derived - weaker than the positional
+     checks used elsewhere, and the reason Papillomaviridae was the intended primary of the two.
+3. Go/no-go per family on ColabFold 3Di (go_no_go.py): Rhabdoviridae, Picornaviridae and Orthoherpesviridae
+   passed; Paramyxoviridae, Phenuiviridae and Papillomaviridae failed (see README), so only the ColabFold
+   search is run for those.
 4. For the families that passed: 3Di from ESM3Di (released model) and ProstT5 (foldseek createdb
    --prostt5-model), Foldseek all-vs-all (--exhaustive-search --alignment-type 2 -e inf) on ColabFold, ESM3Di
    and ProstT5 3Di, and MMseqs2 (--prefilter-mode 2 -e inf) on the sequences of the models.
@@ -54,7 +61,9 @@ COLUMNS = ["Viro3D ID", "ICTV Family", "ICTV Genus", "ICTV Species", "protein", 
 # family -> (selection file, run directory)
 FAMILIES = {"Rhabdoviridae": (WORK / "selection.csv", WORK / "rhabdo"),
             "Phenuiviridae": (WORK / "selection_phenuiviridae.csv", WORK / "phenui"),
-            "Picornaviridae": (WORK / "selection_picornaviridae.csv", WORK / "picorna")}
+            "Picornaviridae": (WORK / "selection_picornaviridae.csv", WORK / "picorna"),
+            "Papillomaviridae": (WORK / "selection_papillomaviridae.csv", WORK / "papillo"),
+            "Orthoherpesviridae": (WORK / "selection_orthoherpesviridae.csv", WORK / "orthohe")}
 
 
 def run(*args, binary=FS):
