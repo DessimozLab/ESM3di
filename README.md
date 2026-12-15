@@ -2,6 +2,21 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/DessimozLab/ESM3di/master/logo_ESM3Di_transparent.png" alt="ESM3Di logo: viral protLLM" width="50%"></p>
 
+<!-- Badges: package -->
+<p align="center">
+  <a href="https://pypi.org/project/esm3di/"><img src="https://img.shields.io/pypi/v/esm3di?logo=pypi&logoColor=white" alt="PyPI version"></a>
+  <a href="https://pepy.tech/project/esm3di"><img src="https://static.pepy.tech/personalized-badge/esm3di?period=total&left_color=gray&right_color=orange&left_text=downloads" alt="Total downloads"></a>
+  <a href="https://github.com/DessimozLab/ESM3di/actions/workflows/publish.yml"><img src="https://img.shields.io/github/actions/workflow/status/DessimozLab/ESM3di/publish.yml?branch=master&logo=githubactions&logoColor=white" alt="Build status"></a>
+  
+</p>
+<!-- Badges: resources -->
+<p align="center">
+  <img src="https://img.shields.io/badge/paper-TBA-lightgrey?logo=readthedocs&logoColor=white" alt="Paper in preparation">
+  <a href="https://huggingface.co/cactuskid13/ESM3di_Small_MLM_3di"><img src="https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface" alt="Model on Hugging Face"></a>
+  <a href="https://doi.org/10.5281/zenodo.24082798"><img src="https://img.shields.io/badge/Zenodo-data-1682D4?logo=zenodo&logoColor=white" alt="Data DOI on Zenodo"></a>
+  
+</p>
+
 Predict per-residue **3Di structural tokens** from amino-acid sequences, build
 FoldSeek search databases, and predict polyprotein cleavage sites.
 Pretrained weights are downloaded automatically from
