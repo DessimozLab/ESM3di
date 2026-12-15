@@ -320,8 +320,20 @@ And the underlying methods:
 
 MIT License. Third-party components retain their own licensing requirements.
 
-## Funding
+## Funding and acknowledgements
 
-Funded by NIH through the [Pathogen Data Network](https://www.pathogendatanetwork.org).
+<p align="center">
+  <a href="https://www.sib.swiss"><img src="https://raw.githubusercontent.com/DessimozLab/ESM3di/master/logo_SIB.png" alt="SIB Swiss Institute of Bioinformatics" height="72"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.pathogendatanetwork.org"><img src="https://raw.githubusercontent.com/DessimozLab/ESM3di/master/logo_PDN.png" alt="PDN | Pathogen Data Network" height="100"></a>
+</p>
+
+- **SNSF:** This project was funded in part by the
+  [Swiss National Science Foundation](https://www.snf.ch) under
+  [grant no. 216623](https://data.snf.ch/grants/grant/216623).
+- **SIB:** This project is associated with the
+  [SIB Swiss Institute of Bioinformatics](https://www.sib.swiss).
+- **NIH / PDN:** This resource was funded in part by NIH through the
+  [Pathogen Data Network](https://www.pathogendatanetwork.org).
 
 *This resource is supported by the National Institute Of Allergy And Infectious Diseases of the National Institutes of Health under Award Number U24AI183840. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health.*
