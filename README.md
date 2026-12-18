@@ -11,7 +11,7 @@
 </p>
 <!-- Badges: resources -->
 <p align="center">
-  <img src="https://img.shields.io/badge/paper-TBA-lightgrey?logo=readthedocs&logoColor=white" alt="Paper in preparation">
+  <a href="https://doi.org/10.64898/2026.12.16.774483"><img src="https://img.shields.io/badge/Preprint-bioRxiv-B31B1B?logo=readthedocs&logoColor=white" alt="Preprint on bioRxiv"></a>
   <a href="https://huggingface.co/cactuskid13/ESM3di_Small_MLM_3di"><img src="https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface" alt="Model on Hugging Face"></a>
   <a href="https://doi.org/10.5281/zenodo.24082798"><img src="https://img.shields.io/badge/Zenodo-data-1682D4?logo=zenodo&logoColor=white" alt="Data DOI on Zenodo"></a>
   
@@ -317,19 +317,38 @@ do not interpret their results as evidence of an MLM benefit.
 
 ## Citation
 
-If you use ESM3Di, please cite:
+If you use ESM3Di, please cite the preprint:
 
-- Kim, D.\*, Weikert, F.\*, Hulo, C., Le Mercier, P., Dessimoz, C. & Moi, D.
-  *Protein language model enables metagenomic-scale reconstruction of viral
-  structural evolution.* (\*equal contribution) — in preparation.
-- The data behind the figures:
-  [doi.org/10.5281/zenodo.24082798](https://doi.org/10.5281/zenodo.24082798)
+> Kim, D.\*, Weikert, F.\*, Hulo, C., Le Mercier, P., Dessimoz, C.† & Moi, D.†
+> Protein language model enables metagenomic-scale reconstruction of viral
+> structural evolution. *bioRxiv* (2026).
+> [doi:10.64898/2026.12.16.774483](https://doi.org/10.64898/2026.12.16.774483)
+>
+> \*Joint first authorship. †Joint last authorship.
 
-And the underlying methods:
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@article{kim2026esm3di,
+  title   = {Protein language model enables metagenomic-scale reconstruction of viral structural evolution},
+  author  = {Kim, Dongwook and Weikert, Finn and Hulo, Chantal and Le Mercier, Philippe and Dessimoz, Christophe and Moi, David},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.16.774483}
+}
+```
+</details>
+
+The data behind the figures:
+[doi:10.5281/zenodo.24082798](https://doi.org/10.5281/zenodo.24082798)
+
+Underlying methods:
 
 - ESM++: [Synthyra](https://huggingface.co/Synthyra)
-- LoRA: Hu et al., 2021
-- FoldSeek / 3Di: van Kempen et al., 2023
+- LoRA: Hu et al., 2021, [arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
+- Foldseek / 3Di: van Kempen et al., 2023,
+  [doi:10.1038/s41587-023-01773-0](https://doi.org/10.1038/s41587-023-01773-0)
 
 ## License
 

@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use ESM3Di, please cite the preprint below."
+title: "ESM3Di"
+type: software
+license: MIT
+version: 0.2.1
+repository-code: "https://github.com/DessimozLab/ESM3di"
+url: "https://pypi.org/project/esm3di/"
+keywords:
+  - protein language model
+  - 3Di
+  - Foldseek
+  - structural phylogenetics
+  - virus
+authors: &authors
+  - family-names: Kim
+    given-names: Dongwook
+    orcid: "https://orcid.org/0000-0001-7386-3163"
+    affiliation: University of Lausanne
+  - family-names: Weikert
+    given-names: Finn
+    orcid: "https://orcid.org/0009-0003-0996-122X"
+    affiliation: SIB Swiss Institute of Bioinformatics
+  - family-names: Hulo
+    given-names: Chantal
+    orcid: "https://orcid.org/0000-0001-8176-7999"
+    affiliation: SIB Swiss Institute of Bioinformatics
+  - family-names: Le Mercier
+    given-names: Philippe
+    orcid: "https://orcid.org/0000-0001-8528-090X"
+    affiliation: SIB Swiss Institute of Bioinformatics
+  - family-names: Dessimoz
+    given-names: Christophe
+    orcid: "https://orcid.org/0000-0002-2170-853X"
+    affiliation: University of Lausanne
+  - family-names: Moi
+    given-names: David
+    orcid: "https://orcid.org/0000-0002-2664-7385"
+    affiliation: University of Minho
+preferred-citation:
+  type: article
+  title: "Protein language model enables metagenomic-scale reconstruction of viral structural evolution"
+  authors: *authors
+  journal: bioRxiv
+  year: 2026
+  month: 12
+  doi: "10.64898/2026.12.16.774483"
+  url: "https://www.biorxiv.org/content/10.64898/2026.12.16.774483v1"
+  notes: "Preprint. Joint first authors: Dongwook Kim and Finn Weikert. Joint last authors: Christophe Dessimoz and David Moi."
+references:
+  - type: data
+    title: "Data for the manuscript \"Protein language model enables metagenomic-scale reconstruction of viral structural evolution\""
+    authors: *authors
+    doi: "10.5281/zenodo.24082798"
+    url: "https://doi.org/10.5281/zenodo.24082798"
